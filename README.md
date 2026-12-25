@@ -1,5 +1,6 @@
 # Christmas Light Show
-Hudson Brackeen
+*Hudson Brackeen*
+
 *Uploaded for the Undergraduate Admission Portfolios*
 
 <p>For reviewers: This is an extensive document that outlines the majority of the systems housed in this project. I understand your time is limited so I would recommend briefly reviewing the "Chain of Command" within "Technical Description" to help understand my developmental process.</p>
